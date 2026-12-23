@@ -125,20 +125,20 @@
      ------------------------------------------------------------------------ */
   var domainModes = {
     bioactivity: {
-      step: '6. HITL Review (100%)',
-      note: '<strong>Bioactivity mode:</strong> Open-weight models on owned GPUs perform extraction and normalization, followed by scientist-in-the-loop (HITL) review of every record prior to CAS BioFinder® release.'
+      step: '6. SiTL Review (100%)',
+      note: '<strong>Bioactivity mode (SiTL):</strong> Open-weight models on owned GPUs perform extraction and normalization, followed by scientist-in-the-loop review of every record prior to CAS BioFinder® release (~25&times; protocol yield benchmark).'
     },
     polymers: {
-      step: '6. LLM-as-Judge (Exception)',
-      note: '<strong>Polymers mode:</strong> Adds a thin prompt and taxonomy layer aligned to ISO, ASTM and IUPAC standards, using LLM-as-judge scoring with scientist review by exception.'
+      step: '6. SoTL / LLM-as-Judge',
+      note: '<strong>Polymers mode (SoTL):</strong> Adds a thin prompt and ISO 1043-1 / 1629 taxonomy layer, using LLM-as-judge scoring with scientist review by exception across P-S-P-P curation.'
     },
     metabolites: {
-      step: '6. LLM-as-Judge (Exception)',
-      note: '<strong>Metabolites mode:</strong> Reuses the same seven-stage pipeline and controlled-vocabulary services, running LLM-as-judge evaluation to escalate only flagged edge cases.'
+      step: '6. SoTL / LLM-as-Judge',
+      note: '<strong>Metabolites mode (SoTL):</strong> Reuses the same seven-stage pipeline and governed controlled-vocabulary hub (~7.5K terms), escalating only flagged edge cases to scientists.'
     },
     rna: {
-      step: '6. LLM-as-Judge (Exception)',
-      note: '<strong>RNA Therapeutics mode:</strong> Deployed on the shared open-weight inference stack using domain prompts and LLM-as-judge scoring—new domain added without building a new pipeline.'
+      step: '6. SoTL / LLM-as-Judge',
+      note: '<strong>RNA Therapeutics mode (SoTL):</strong> Deployed on the shared open-weight inference stack using domain prompts and LLM-as-judge scoring — new domain added without building a new pipeline.'
     }
   };
 
