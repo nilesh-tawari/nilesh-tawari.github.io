@@ -1991,3 +1991,299 @@ ul, ol {
     text-decoration: none;
   }
 }
+
+/* ==========================================================================
+   Executive Magnet Enhancements (Dec 2026)
+   ========================================================================== */
+.hero-grid {
+  grid-template-columns: minmax(0, 1fr) 298px;
+  gap: 44px;
+}
+
+.hero-thesis {
+  font-family: var(--font-serif);
+  font-size: clamp(1.06rem, 1.8vw, 1.24rem);
+  line-height: 1.5;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding: 2px 0 2px 16px;
+  margin-bottom: 16px;
+  max-width: 62ch;
+}
+.hero-thesis strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.dossier-portrait-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dossier-portrait {
+  width: 78px;
+  height: 78px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1.5px solid var(--border-strong);
+  background: #e6eff0;
+  flex-shrink: 0;
+}
+
+.dossier-mini-sub {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.hero-affil-item {
+  align-items: flex-start;
+}
+.hero-affil-item svg {
+  margin-top: 4px;
+}
+
+.dossier-link-btn {
+  appearance: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  justify-content: center;
+}
+
+.institution-strip {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+
+.inst-label {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.inst-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.87rem;
+  font-weight: 550;
+  color: var(--ink-secondary);
+}
+
+.inst-sep {
+  color: var(--gold);
+}
+
+/* Executive Mandate Cards */
+.mandate-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.mandate-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-top: 2.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  padding: 22px 22px 20px;
+  box-shadow: var(--shadow-sm);
+}
+[data-theme="dark"] .mandate-card {
+  border-top-color: var(--accent);
+}
+
+.mandate-num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.mandate-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.mandate-body {
+  font-size: 0.91rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.exec-quote {
+  margin: 0;
+  padding: 20px 24px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-md);
+}
+.exec-quote blockquote {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-style: italic;
+  line-height: 1.58;
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+.exec-quote figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--gold);
+}
+
+/* 2025-2026 Case Studies Grid */
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.case-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 24px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.case-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.case-title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.case-body {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+  flex: 1;
+}
+
+.case-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 6px;
+}
+
+/* Updated 3-bar GPU Scale Visual (48 -> 192 -> 576 GB) */
+.gpu-fill-48  { width: 8.33%;  background: var(--ink-muted); }
+.gpu-fill-192 { width: 33.33%; background: var(--navy); }
+.gpu-fill-576 { width: 100%;   background: var(--accent); }
+
+/* Demoted Open-Source Archive Strip */
+.oss-archive {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.oss-archive-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.oss-status {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.oss-mini-stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.oss-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .mandate-cards,
+  .case-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .dossier-portrait-row {
+    border-bottom: 1pt solid #d4dce3;
+    padding-bottom: 6pt;
+    margin-bottom: 6pt;
+  }
+  .dossier-portrait {
+    width: 54pt;
+    height: 54pt;
+  }
+  .mandate-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8pt;
+  }
+  .case-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8pt;
+  }
+  .mandate-card,
+  .case-card,
+  .exec-quote {
+    box-shadow: none;
+    break-inside: avoid;
+    padding: 8pt 10pt;
+  }
+  .oss-archive,
+  .institution-strip {
+    display: none !important;
+  }
+}
